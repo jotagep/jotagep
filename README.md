@@ -34,8 +34,8 @@
 
 ### Last Starred Repos ✨ [^1]
 
-- [every-app/open-seo](https://github.com/every-app/open-seo) - 30252 ⭐️
-- [google/comprehensive-rust](https://github.com/google/comprehensive-rust) - 33685 ⭐️
-- [emmabostian/developer-portfolios](https://github.com/emmabostian/developer-portfolios) - 27973 ⭐️
+- [every-app/open-seo](https://github.com/every-app/open-seo) - 30332 ⭐️
+- [google/comprehensive-rust](https://github.com/google/comprehensive-rust) - 33704 ⭐️
+- [emmabostian/developer-portfolios](https://github.com/emmabostian/developer-portfolios) - 27979 ⭐️
 
-[^1]: Updated at  10 Dec 2026 13:16:21 UTC
+[^1]: Updated at  11 Dec 2026 08:55:53 UTC
