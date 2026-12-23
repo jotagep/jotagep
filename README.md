@@ -34,8 +34,8 @@
 
 ### Last Starred Repos ✨ [^1]
 
-- [cloudflare/kumo](https://github.com/cloudflare/kumo) - 4404 ⭐️
-- [every-app/open-seo](https://github.com/every-app/open-seo) - 31180 ⭐️
+- [cloudflare/kumo](https://github.com/cloudflare/kumo) - 4406 ⭐️
+- [every-app/open-seo](https://github.com/every-app/open-seo) - 31220 ⭐️
 - [google/comprehensive-rust](https://github.com/google/comprehensive-rust) - 33775 ⭐️
 
-[^1]: Updated at  22 Dec 2026 22:46:23 UTC
+[^1]: Updated at  23 Dec 2026 13:11:20 UTC
